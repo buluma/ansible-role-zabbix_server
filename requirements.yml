@@ -1,13 +1,16 @@
 ---
 collections:
-  - name: ansible.posix
+  - name: ansible.mariadb
   - name: ansible.mysql
-    version: "<6.0.0"
+  - name: ansible.posix
 roles:
   - name: buluma.bootstrap
   - name: buluma.ca_certificates
   - name: buluma.core_dependencies
   - name: buluma.container_docs
   - name: buluma.mysql
+    # Pin the shared probe until it is included in a Galaxy release.
+    src: https://github.com/buluma/ansible-role-mysql.git
+    version: "28077812abd7196387d740a93e54d33f47471112"
   - name: buluma.selinux
   - name: buluma.zabbix_repository
