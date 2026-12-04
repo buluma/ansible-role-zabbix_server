@@ -2,6 +2,7 @@
 collections:
   - name: ansible.posix
   - name: ansible.mysql
+    version: "<6.0.0"
 roles:
   - name: buluma.bootstrap
   - name: buluma.ca_certificates
