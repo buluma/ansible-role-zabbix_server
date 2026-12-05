@@ -45,5 +45,5 @@
         - name: zabbix
       mysql_users:
         - name: zabbix
-          password: zabbix
+          password: "{{ zabbix_molecule_database_password }}"
           priv: "zabbix.*:ALL"
